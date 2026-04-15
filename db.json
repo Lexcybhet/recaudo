@@ -105,6 +105,7 @@
     "nombre": "Daniel",
     "numero_id": 35795146,
     "correo": "daniel1payco@pruebas.com",
+     "valor": 12345.69,
     "vencimiento": "2026-04-15"
   }
 ]
